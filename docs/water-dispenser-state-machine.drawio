@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0" version="26.2.14">
+  <diagram name="第 1 页" id="xSXTCFJ1V-4RFUt-ZtTx">
+    <mxGraphModel dx="1635" dy="537" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-1" value="状态0&lt;div&gt;锁定状态&lt;/div&gt;&lt;div&gt;红亮绿灭&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="130" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-2" value="状态1&lt;div&gt;解锁状态&lt;/div&gt;&lt;div&gt;红灭绿灭&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="490" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-3" value="状态2&lt;div&gt;放水状态&lt;/div&gt;&lt;div&gt;红灭绿亮&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="260" y="400" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-5" value="" style="curved=1;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" parent="1" source="27gQPIVJHqCEsGs5T1hI-1" target="27gQPIVJHqCEsGs5T1hI-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="130" as="sourcePoint" />
+            <mxPoint x="350" y="80" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="310" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-6" value="按下童锁按键持续3秒事件/解锁事件处理" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="200" y="50" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-10" value="" style="curved=1;endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="27gQPIVJHqCEsGs5T1hI-2" target="27gQPIVJHqCEsGs5T1hI-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="300" as="sourcePoint" />
+            <mxPoint x="556" y="252" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="620" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-11" value="按下并释放热水按键事件/&lt;div&gt;放水事件处理&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="560" y="330" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-13" value="" style="curved=1;endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="27gQPIVJHqCEsGs5T1hI-3" target="27gQPIVJHqCEsGs5T1hI-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="240" y="360" as="sourcePoint" />
+            <mxPoint x="117.5" y="333" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="30" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-14" value="按下并释放热水按键事件/&lt;div&gt;停止放水、锁定事件处理&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="-40" y="360" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-15" value="" style="curved=1;endArrow=classic;html=1;rounded=0;exitX=0.06;exitY=0.266;exitDx=0;exitDy=0;entryX=0.911;entryY=0.266;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" parent="1" source="27gQPIVJHqCEsGs5T1hI-2" target="27gQPIVJHqCEsGs5T1hI-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="260" as="sourcePoint" />
+            <mxPoint x="300" y="210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="310" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27gQPIVJHqCEsGs5T1hI-16" value="3秒内未按下热水按键事件/锁定事件处理" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="200" y="200" width="240" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
